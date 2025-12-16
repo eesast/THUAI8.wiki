@@ -2,7 +2,7 @@
 
 ## 概述
 
-THUAI8，即清华大学第八届人工智能挑战赛电子系赛道，为原清华大学电子系第 26 届队式程序设计大赛（teamstyle26），是 [THUAI7](https://github.com/eesast/THUAI7/wiki) 的后继之作。目前项目仍在开发中，敬请期待。
+THUAI8，即清华大学第八届人工智能挑战赛电子系赛道，为原清华大学电子系第 26 届队式程序设计大赛（teamstyle26），是 [THUAI7](https://github.com/eesast/THUAI7/wiki) 的后继之作。
 
 ## 历史沿革
 
